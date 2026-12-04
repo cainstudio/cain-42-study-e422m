@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e422m-experiment-coordination-2026-11-27",
+  "seal": "OMEGA-000000583",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-27T15:21:25Z",
+  "sealed_merkle_root": "688a63910b203efeba82da142130e35e446eb4434ecbbeadf647a9dee4f626b2",
+  "root_matches": true,
+  "study_verdict": "GOVERNED_MEMORY_EXPERIMENT_COORDINATION_SUPPORTED"
+ }
+]

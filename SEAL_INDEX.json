@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e422m-experiment-coordination-2026-11-27": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e422m-experiment-coordination-2026-11-27/",
+   "decision_id": "fd_07dddfdbd3aa4b199deacdbd",
+   "ip_flagged": 0,
+   "merkle_root": "688a63910b203efeba82da142130e35e446eb4434ecbbeadf647a9dee4f626b2",
+   "seal_label": "OMEGA-000000583",
+   "seal_number": 583,
+   "sealed_at": "2026-11-27T15:21:25Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e422m_offline.py: exit 0 \u00b7 OK 18134/18134  verdict=GOVERNED_MEMORY_EXPERIMENT_COORDINATION_SUPPORTED"
+  }
+ }
+}
